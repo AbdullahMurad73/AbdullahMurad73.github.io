@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Tajawal:wght@400;500;700&family=Almarai:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@400;500;600&family=El+Messiri:wght@400;600;700&family=Amiri:wght@400;700&family=Noto+Kufi+Arabic:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#16181d; --muted:#5a6070; --line:#d8dce4; --accent:#0f5c8c;
+  --ink:#16181d; --muted:#3f4554; --line:#d8dce4; --accent:#0f5c8c;
   --soft:#eef4f9; --page:#ffffff; --bg:#e9ecf1;
   --font-ar:"IBM Plex Sans Arabic"; --font-en:"IBM Plex Sans";
   --scale:1;
@@ -84,35 +84,37 @@ body.en .page{direction:ltr;text-align:left}
   font-size:.83em;color:var(--muted)}
 .contact a,.contact span{color:var(--muted);text-decoration:none}
 
-h2{font-size:.88em;font-weight:700;color:var(--accent);text-transform:uppercase;
+h2{font-size:.95em;font-weight:700;color:var(--accent);text-transform:uppercase;
   letter-spacing:.06em;margin:18px 0 9px;padding-bottom:4px;
   border-bottom:1px solid var(--line)}
-.summary{font-size:.9em;color:var(--ink);text-align:justify}
+.summary{font-size:.95em;color:var(--ink);text-align:justify}
 
 .job{margin-bottom:13px;break-inside:avoid}
 .job-top{display:flex;justify-content:space-between;gap:12px;
   align-items:baseline;flex-wrap:wrap}
-.job h3{font-size:.95em;font-weight:600}
-.job .org{font-size:.86em;color:var(--accent);font-weight:500}
-.job .when{font-size:.8em;color:var(--muted);white-space:nowrap;font-weight:500}
+.job h3{font-size:1.02em;font-weight:600}
+.job .org{font-size:.92em;color:var(--accent);font-weight:500}
+.job .when{font-size:.86em;color:var(--muted);white-space:nowrap;font-weight:500}
 .job ul{margin:5px 0 0;padding-inline-start:17px}
-.job li{font-size:.855em;color:var(--muted);margin-bottom:2px}
+.job li{font-size:.93em;color:var(--muted);margin-bottom:2px}
 
-.sk{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:.855em}
+.sk{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:.93em}
 .sk dt{font-weight:600;white-space:nowrap;color:var(--ink)}
 .sk dd{color:var(--muted)}
 
 .proj{margin-bottom:10px;break-inside:avoid}
 .proj-top{display:flex;justify-content:space-between;gap:12px;
   align-items:baseline;flex-wrap:wrap}
-.proj h3{font-size:.92em;font-weight:600}
-.proj .when{font-size:.79em;color:var(--muted);white-space:nowrap}
-.proj p{font-size:.85em;color:var(--muted);margin-top:2px}
-.proj .tech{font-size:.79em;color:var(--accent);margin-top:2px}
-.win{background:var(--soft);color:var(--accent);font-size:.72em;font-weight:700;
+.proj h3{font-size:1em;font-weight:600}
+.proj .when{font-size:.86em;color:var(--muted);white-space:nowrap}
+.proj p{font-size:.93em;color:var(--muted);margin-top:2px}
+.proj ul{margin:4px 0 0;padding-inline-start:17px}
+.proj li{font-size:.93em;color:var(--muted);margin-bottom:2px}
+.proj .tech{font-size:.86em;color:var(--accent);margin-top:2px}
+.win{background:var(--soft);color:var(--accent);font-size:.78em;font-weight:700;
   padding:1px 8px;border-radius:99px}
 
-.cert{display:flex;justify-content:space-between;gap:12px;font-size:.855em;
+.cert{display:flex;justify-content:space-between;gap:12px;font-size:.93em;
   margin-bottom:4px;flex-wrap:wrap}
 .cert .when{color:var(--muted);font-size:.8em;white-space:nowrap}
 
@@ -134,20 +136,26 @@ h2{font-size:.88em;font-weight:700;color:var(--accent);text-transform:uppercase;
   a{color:var(--muted) !important;text-decoration:none}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 
-  /* ضغط لصفحتين */
-  html{font-size:12.4px}
-  body{line-height:1.42}
-  .hdr{padding-bottom:9px;margin-bottom:11px;border-bottom-width:2px}
-  .contact{margin-top:6px;gap:2px 12px}
-  h2{margin:11px 0 5px;padding-bottom:2px}
-  .job{margin-bottom:7px}
-  .job ul{margin-top:2px;padding-inline-start:15px}
-  .job li{line-height:1.42;margin-bottom:0}
-  .proj{margin-bottom:6px}
-  .proj p{line-height:1.42;margin-top:1px}
-  .sk{gap:2px 10px}
-  .sk dd{line-height:1.42}
-  .cert{margin-bottom:2px}
+  /* حجم طباعة مريح: نص أساسي ≈ 10.5–11pt، عناوين ≈ 12–13pt */
+  html{font-size:14px}
+  body{line-height:1.45}
+  .job,.proj{break-inside:auto;page-break-inside:auto}
+  .job-top,.proj-top,.proj>p:first-of-type{break-after:avoid;page-break-after:avoid}
+  li{break-inside:avoid;page-break-inside:avoid}
+  .page{font-size:calc(1rem * var(--scale)) !important}
+  .hdr{padding-bottom:10px;margin-bottom:12px;border-bottom-width:2px}
+  .hdr h1{font-size:1.8em}
+  .contact{margin-top:6px;gap:3px 14px;font-size:.88em}
+  h2{margin:13px 0 6px;padding-bottom:3px;font-size:.98em}
+  .job{margin-bottom:9px}
+  .job ul{margin-top:3px;padding-inline-start:16px}
+  .job li{line-height:1.45;margin-bottom:0}
+  .proj{margin-bottom:8px}
+  .proj p{line-height:1.45;margin-top:2px}
+  .proj ul{margin-top:3px}
+  .sk{gap:3px 10px}
+  .sk dd{line-height:1.45}
+  .cert{margin-bottom:3px}
 }
 @media(max-width:800px){.page{padding:1.2cm 1cm;margin:12px auto}}
 
@@ -311,27 +319,60 @@ h2{font-size:.88em;font-weight:700;color:var(--accent);text-transform:uppercase;
   <div class="tools"><button type="button" data-add="proj">+ مشروع</button></div>
   <div data-list="proj">
 
+  <div class="proj item"><button class="x" title="حذف" type="button">✕</button>
+    <div class="proj-top"><h3 data-e>متجر الضيافة — منصة تجارة إلكترونية SaaS متعددة المتاجر</h3><div class="when" data-e>2026</div></div>
+    <p data-e>منصة <strong>Headless Commerce</strong> يملكها مالك واحد ويُدار عليها عدة متاجر لعملاء مختلفين (مطاعم وبوفيهات)، كل عميل يتحكم في متجره فقط.</p>
+    <ul>
+      <li data-e><strong>تعدد المتاجر (Multi-Tenant):</strong> عزل كامل لبيانات وطلبات ومنتجات كل عميل عبر Channels، مع صلاحيات إدارة منفصلة لكل متجر.</li>
+      <li data-e><strong>ست إضافات مخصصة كتبتها بنفسي:</strong> طلب عروض الأسعار، سعة الحجز، جدولة المطبخ، تقارير المبيعات، وتقييمات المنتجات.</li>
+      <li data-e><strong>واجهة سريعة ومهيأة لمحركات البحث (SEO):</strong> Next.js مع العرض من الخادم (SSR)، ودعم كامل للعربية والإنجليزية (RTL/LTR).</li>
+      <li data-e><strong>تطبيق PWA</strong> يُثبَّت على الجوال ويعمل حتى دون اتصال بالإنترنت.</li>
+      <li data-e><strong>إدارة متكاملة:</strong> المنتجات والمتغيرات والمخزون والطلبات والعملاء والعروض من لوحة تحكم واحدة.</li>
+      <li data-e><strong>واجهة GraphQL</strong> موحّدة ونشر قابل للتوسع عبر Docker.</li>
+    </ul>
+    <div class="tech" data-e>Vendure · Next.js 16 · React 19 · PostgreSQL · GraphQL · Docker</div>
+  </div>
+
+  <div class="proj role-dev item"><button class="x" title="حذف" type="button">✕</button>
+    <div class="proj-top"><h3 data-e>عقارX — منصة عقارات للسوق السعودي</h3><div class="when" data-e>2026</div></div>
+    <p data-e>واجهة خلفية كاملة لمنصة إعلانات عقارية تخدم الملاك والوسطاء والمكاتب العقارية.</p>
+    <ul>
+      <li data-e><strong>دخول آمن بدون كلمة مرور:</strong> تحقق برمز OTP على الجوال مع JWT، وحماية من تكرار الطلبات عبر Redis.</li>
+      <li data-e><strong>بحث جغرافي بالخريطة:</strong> عرض العقارات حسب الموقع والحي، مع فلاتر السعر والنوع والمساحة.</li>
+      <li data-e><strong>دورة نشر احترافية:</strong> رفع الإعلان والصور ← مراجعة واعتماد من الإدارة ← النشر، لضمان جودة المحتوى.</li>
+      <li data-e><strong>صلاحيات صارمة حسب الدور (RBAC):</strong> مالك، وسيط، مشرف — كلٌّ يرى ويعدّل ما يخصه فقط.</li>
+      <li data-e><strong>المفضلة</strong> للمستخدمين، وتخزين مؤقت (Cache) يسرّع النتائج.</li>
+      <li data-e><strong>بنية قابلة للتوسع:</strong> NestJS بوحدات منفصلة وTypeORM وPostgreSQL، ونشر عبر Docker.</li>
+    </ul>
+    <div class="tech" data-e>NestJS · TypeORM · PostgreSQL · Redis · Docker</div>
+  </div>
+
   <div class="proj role-dev item"><button class="x" title="حذف" type="button">✕</button>
     <div class="proj-top"><h3 data-e>محرّك الوكلاء — منصة وكلاء ذكاء اصطناعي</h3><div class="when" data-e>2026</div></div>
     <p data-e>محرّك إنتاجي على <strong>Claude API</strong>: سبعة وكلاء متخصصين مع توجيه آلي للطلبات، حلقة استدعاء أدوات (Tool Use) بثماني أدوات، ذاكرة محادثات على PostgreSQL، بثّ لحظي عبر Socket.io، تكامل مع تيليجرام وتقويم جوجل، مهام مجدولة، و<strong>بوابة موافقة بشرية</strong> تسبق أي عملية حساسة — مع تخزين مؤقت للسياق يخفض كلفة الاستدعاءات. تكامل مستمر عبر GitHub Actions ونشر بـDocker.</p>
     <div class="tech" data-e>Node.js · Express · Claude API · PostgreSQL · Socket.io · node-cron · Docker</div>
   </div>
+
+  <div class="proj role-dev item"><button class="x" title="حذف" type="button">✕</button>
+    <div class="proj-top"><h3 data-e>أكوما مايند — منصة مسابقات للأطفال (akumamind.com)</h3><div class="when" data-e>2026</div></div>
+    <p data-e>منصة مسابقات <strong>منشورة ويستخدمها جمهور فعلي</strong>: المشرف يولّد التذاكر والأكواد، والطفل يُدخل كوده ويعرف نتيجته فوراً. مستويات (ذهبي، فضي، برونزي) ونقاط تُحسب حسب صحة الإجابة وسرعتها، وتسجيل بالاسم الرباعي ورقم الجوال، ولوحة تحكم كاملة تتحكم في التذاكر والمتسابقين والجوائز وكل صور الموقع، مع إشعارات SMS وواتساب عبر Twilio.</p>
+    <div class="tech" data-e>PHP · MySQL · Twilio · WhatsApp · Hostinger</div>
+  </div>
+
+  <div class="proj role-dev item"><button class="x" title="حذف" type="button">✕</button>
+    <div class="proj-top"><h3 data-e>لوحات التميّز — نظام واحد لموقعين</h3><div class="when" data-e>2026</div></div>
+    <p data-e>تثبيت واحد وقاعدة بيانات واحدة يخدمان موقعين عامّين على نطاقين مختلفين (thetop100schools.com و familyservices-sa.com)، بلوحة تحكم واحدة محمية تدير الاثنين.</p>
+    <div class="tech" data-e>PHP · MySQL · Multi-Domain</div>
+  </div>
+
+  <div class="proj role-dev item"><button class="x" title="حذف" type="button">✕</button>
+    <div class="proj-top"><h3 data-e>تطوير منصة PFSC التعليمية ومتجر دعم الأسرة المنتجة</h3><div class="when" data-e>2026</div></div>
+    <p data-e>لعميل فعلي: إضافة أدوار مستخدمين جديدة (محامٍ، مستشار) بمسارات تسجيل خاصة، وباقات خدمات وبطاقات خدمات في الصفحة الرئيسية لمنصة pfsc-sa.com؛ وصيانة وتطوير متجر WordPress / WooCommerce للأسر المنتجة. التطوير محلياً ثم الرفع على الخادم المباشر.</p>
+    <div class="tech" data-e>PHP · MySQL · WordPress · WooCommerce · Hostinger</div>
+  </div>
   <div class="proj item"><button class="x" title="حذف" type="button">✕</button>
     <div class="proj-top"><h3 data-e>روبوت الاستقبال الذكي (MIRA) <span class="win" data-e>المركز الأول</span></h3><div class="when" dir="ltr" data-e>2023 – 2024</div></div>
     <p data-e>مطور ومشرف فريق. برمجة أجزاء من النظام وحل مشاكل التكامل بين العتاد والبرمجيات، والإشراف على فريق من <strong>12 عضواً</strong>، وإدارة الميزانية. حصد المركز الأول على مستوى مشاريع التخرج.</p>
-  </div>
-
-  <div class="proj item"><button class="x" title="حذف" type="button">✕</button>
-    <div class="proj-top"><h3 data-e>متجر الضيافة — منصة تجارة إلكترونية</h3><div class="when" data-e>2026</div></div>
-    <p data-e>منصة Headless Commerce كاملة مع ست إضافات مخصصة (طلب عروض أسعار، سعة الحجز، جدولة المطبخ، تقارير المبيعات، تقييمات المنتجات)، وتطبيق PWA يعمل دون اتصال ويدعم لغتين.</p>
-    <div class="tech" data-e>Vendure · Next.js 16 · React 19 · PostgreSQL · GraphQL · Docker</div>
-  </div>
-
-
-  <div class="proj role-dev item"><button class="x" title="حذف" type="button">✕</button>
-    <div class="proj-top"><h3 data-e>عقارX — منصة عقارات</h3><div class="when" data-e>2026</div></div>
-    <p data-e>مصادقة عبر OTP مع JWT، إدارة العقارات ورفع الصور، نشر الإعلانات والبحث الجغرافي بالخريطة، المفضلة، ولوحة مراجعة إدارية بصلاحيات صارمة.</p>
-    <div class="tech" data-e>NestJS · TypeORM · PostgreSQL · Redis · Docker</div>
   </div>
 
   <div class="proj role-dev item"><button class="x" title="حذف" type="button">✕</button>
@@ -361,7 +402,13 @@ h2{font-size:.88em;font-weight:700;color:var(--accent);text-transform:uppercase;
   <h2 data-e>المهارات</h2>
   <dl class="sk">
     <dt class="role-dev role-net" data-e>البرمجة والتطوير</dt>
-    <dd class="role-dev role-net" data-e>JavaScript · TypeScript · Python · PHP · React · Next.js · Node.js · NestJS · Express · Tailwind CSS · REST APIs · GraphQL</dd>
+    <dd class="role-dev role-net" data-e>JavaScript · TypeScript · Python · PHP · SQL · React · Next.js · Vite · Angular · Node.js · NestJS · Express · Laravel · Tailwind CSS · Bootstrap · REST APIs · GraphQL · Socket.io</dd>
+    <dt class="role-dev" data-e>التجارة الإلكترونية والتكاملات</dt>
+    <dd class="role-dev" data-e>Vendure · WordPress · WooCommerce · Twilio (SMS / واتساب) · التحقق بـ OTP · Webhooks · Hostinger · cPanel</dd>
+    <dt class="role-dev" data-e>أمن التطبيقات</dt>
+    <dd class="role-dev" data-e>مصادقة JWT و OTP · صلاحيات حسب الدور (RBAC) · تشفير كلمات المرور · الحماية من SQL Injection و XSS · أساسيات OWASP Top 10 · HTTPS / SSL</dd>
+    <dt class="role-dev" data-e>أنظمة التتبع</dt>
+    <dd class="role-dev" data-e>تتبع الطلبات والشحنات · تتبع المركبات والأساطيل عبر GPS وواجهات الخرائط · تتبع المهام والأخطاء (Jira · Trello · GitHub Issues)</dd>
     <dt class="role-dev" data-e>قواعد البيانات</dt>
     <dd class="role-dev" data-e>PostgreSQL · MySQL · SQL Server · Oracle · MongoDB · Redis · Firebase</dd>
     <dt class="role-dev" data-e>هندسة الذكاء الاصطناعي</dt>
@@ -369,11 +416,13 @@ h2{font-size:.88em;font-weight:700;color:var(--accent);text-transform:uppercase;
     <dt class="role-it role-net" data-e>الدعم الفني والتشغيل</dt>
     <dd class="role-it role-net" data-e>تشخيص أعطال الأجهزة والبرمجيات · الدعم عن بُعد · دعم نقاط البيع (POS) · الطابعات · تركيب الأنظمة (Windows 10/11)</dd>
     <dt class="role-it role-net" data-e>أمن المعلومات واستمرارية الأعمال</dt>
-    <dd class="role-it role-net" data-e>إدارة الصلاحيات والتحكم في الوصول (Active Directory) · النسخ الاحتياطي والاستعادة · أنظمة المراقبة والتحكم في الدخول · التوثيق وإعداد التقارير الفنية</dd>
+    <dd class="role-it role-net" data-e>إدارة الصلاحيات والتحكم في الوصول (Active Directory · Group Policy) · مبدأ أقل الصلاحيات · سياسات كلمات المرور والتحقق الثنائي (MFA) · حماية الأجهزة ومكافحة الفيروسات · أساسيات الجدار الناري · النسخ الاحتياطي والتعافي من الكوارث · التوعية بالتصيّد · Kali Linux و Wireshark (معرفة عملية)</dd>
+    <dt class="role-it role-net" data-e>أنظمة التتبع</dt>
+    <dd class="role-it role-net" data-e>أجهزة ومنصات تتبع المركبات والأساطيل (GPS) · تتبع الأصول · أنظمة تذاكر الدعم وتتبع المهام (Jira · Trello)</dd>
     <dt data-e>أنظمة وإدارة IT</dt>
     <dd data-e>Windows Server · Active Directory · Microsoft 365 · Odoo ERP · Oracle ERP · Onyx Pro · Backup &amp; Recovery</dd>
     <dt class="role-it role-net" data-e>الشبكات والبنية التحتية</dt>
-    <dd class="role-it role-net" data-e>LAN / WAN · TCP/IP · Routers &amp; Switches · TP-Link · Huawei · تمديد الكابلات · إعداد Wi-Fi</dd>
+    <dd class="role-it role-net" data-e>LAN / WAN · TCP/IP · DHCP · DNS · VLAN · أساسيات VPN · Routers &amp; Switches · TP-Link · Huawei · تمديد الكابلات · إعداد Wi-Fi</dd>
     <dt class="role-it role-net" data-e>أنظمة المراقبة والأمن</dt>
     <dd class="role-it role-net" data-e>CCTV (Hikvision · Dahua · D-Link) · iVMS-4200 · أنظمة البصمة (Biometric)</dd>
     <dt data-e>تحليل البيانات</dt>
@@ -399,6 +448,8 @@ h2{font-size:.88em;font-weight:700;color:var(--accent);text-transform:uppercase;
   <div class="cert item"><button class="x" title="حذف" type="button">✕</button><span data-e><strong>Crash Course on Python</strong></span><span class="when" data-e>2025</span></div>
   <div class="cert item"><button class="x" title="حذف" type="button">✕</button><span data-e><strong>دورة عملي شبكات</strong> — معهد التكنولوجيا · 70 ساعة · بتقدير 96% (ممتاز)</span><span class="when" data-e>2024</span></div>
   <div class="cert item"><button class="x" title="حذف" type="button">✕</button><span data-e><strong>أنظمة المراقبة (CCTV)</strong> — المركز العالمي للتدريب والتطوير · 45 ساعة · بتقدير 90% · أنظمة IP و Analog متعددة العلامات (Hikvision · Dahua · D-Link)</span><span class="when" data-e>ديسمبر 2025 – يناير 2026</span></div>
+  <div class="cert item"><button class="x" title="حذف" type="button">✕</button><span data-e><strong>دورة الحماية والأمن الإلكتروني</strong> · 12 ساعة</span><span class="when" data-e></span></div>
+  <div class="cert role-it role-net item"><button class="x" title="حذف" type="button">✕</button><span data-e><strong>صيانة الحاسب الآلي (عتاد وبرمجيات)</strong> · 28 ساعة</span><span class="when" data-e></span></div>
   </div>
 </div>
 
@@ -503,27 +554,60 @@ h2{font-size:.88em;font-weight:700;color:var(--accent);text-transform:uppercase;
   <div class="tools"><button type="button" data-add="proj">+ Project</button></div>
   <div data-list="proj">
 
+  <div class="proj item"><button class="x" title="حذف" type="button">✕</button>
+    <div class="proj-top"><h3 data-e>Aldiyafa Store — Multi-Tenant SaaS E-commerce Platform</h3><div class="when" data-e>2026</div></div>
+    <p data-e><strong>Headless commerce</strong> platform run by one owner that hosts separate stores for multiple clients (restaurants, buffets); each client controls only their own store.</p>
+    <ul>
+      <li data-e><strong>Multi-tenant:</strong> full isolation of each client's products, orders and data via Channels, with per-store admin permissions.</li>
+      <li data-e><strong>Six custom plugins I built:</strong> quote requests, booking capacity, kitchen scheduling, sales reporting and product reviews.</li>
+      <li data-e><strong>Fast, SEO-ready storefront:</strong> Next.js server-side rendering with full Arabic/English (RTL/LTR) support.</li>
+      <li data-e><strong>Installable PWA</strong> that keeps working offline.</li>
+      <li data-e><strong>Complete back office:</strong> products, variants, inventory, orders, customers and promotions in one dashboard.</li>
+      <li data-e><strong>Unified GraphQL API</strong> and scalable Docker deployment.</li>
+    </ul>
+    <div class="tech" data-e>Vendure · Next.js 16 · React 19 · PostgreSQL · GraphQL · Docker</div>
+  </div>
+
+  <div class="proj role-dev item"><button class="x" title="حذف" type="button">✕</button>
+    <div class="proj-top"><h3 data-e>AqarX — Real Estate Platform for the Saudi Market</h3><div class="when" data-e>2026</div></div>
+    <p data-e>Complete backend for a property listings platform serving owners, brokers and real estate offices.</p>
+    <ul>
+      <li data-e><strong>Passwordless secure login:</strong> SMS OTP verification with JWT, plus Redis-backed rate limiting against abuse.</li>
+      <li data-e><strong>Map-based geographic search:</strong> browse by location and district, with price, type and area filters.</li>
+      <li data-e><strong>Professional publishing workflow:</strong> upload listing and photos → admin review and approval → publish.</li>
+      <li data-e><strong>Strict role-based access (RBAC):</strong> owner, broker, admin — each sees and edits only what they own.</li>
+      <li data-e><strong>Favorites</strong> and caching for fast results.</li>
+      <li data-e><strong>Scalable modular architecture:</strong> NestJS modules, TypeORM, PostgreSQL, deployed with Docker.</li>
+    </ul>
+    <div class="tech" data-e>NestJS · TypeORM · PostgreSQL · Redis · Docker</div>
+  </div>
+
   <div class="proj role-dev item"><button class="x" title="حذف" type="button">✕</button>
     <div class="proj-top"><h3 data-e>Agent Engine — Multi-Agent AI Platform</h3><div class="when" data-e>2026</div></div>
     <p data-e>Production engine on the <strong>Claude API</strong>: seven specialised agents with automatic request routing, an eight-tool <strong>tool-use</strong> loop, PostgreSQL conversation memory, Socket.io live streaming, Telegram and Google Calendar integration, scheduled jobs, and a <strong>human approval gate</strong> ahead of any sensitive operation — with prompt caching to cut call cost. Continuous integration on GitHub Actions, deployed via Docker.</p>
     <div class="tech" data-e>Node.js · Express · Claude API · PostgreSQL · Socket.io · node-cron · Docker</div>
   </div>
+
+  <div class="proj role-dev item"><button class="x" title="حذف" type="button">✕</button>
+    <div class="proj-top"><h3 data-e>Akuma Mind — Kids Competition Platform (akumamind.com)</h3><div class="when" data-e>2026</div></div>
+    <p data-e><strong>Live platform with real users:</strong> admins generate tickets and codes; a child enters a code and gets an instant result. Gold/silver/bronze levels with points scored on answer accuracy and speed, registration by full name and phone, and a full admin panel for tickets, contestants, prizes and every site image — with Twilio SMS and WhatsApp notifications.</p>
+    <div class="tech" data-e>PHP · MySQL · Twilio · WhatsApp · Hostinger</div>
+  </div>
+
+  <div class="proj role-dev item"><button class="x" title="حذف" type="button">✕</button>
+    <div class="proj-top"><h3 data-e>Excellence Boards — One System, Two Sites</h3><div class="when" data-e>2026</div></div>
+    <p data-e>A single installation and database serving two public sites on separate domains (thetop100schools.com and familyservices-sa.com), managed from one secured admin panel.</p>
+    <div class="tech" data-e>PHP · MySQL · Multi-Domain</div>
+  </div>
+
+  <div class="proj role-dev item"><button class="x" title="حذف" type="button">✕</button>
+    <div class="proj-top"><h3 data-e>PFSC Education Platform &amp; Productive Family Store — Client Work</h3><div class="when" data-e>2026</div></div>
+    <p data-e>Added new user roles (lawyer, consultant) with their own registration flows, service packages and homepage service cards to pfsc-sa.com; maintain and extend a WordPress / WooCommerce store for productive families. Developed locally, shipped to the live server.</p>
+    <div class="tech" data-e>PHP · MySQL · WordPress · WooCommerce · Hostinger</div>
+  </div>
   <div class="proj item"><button class="x" title="حذف" type="button">✕</button>
     <div class="proj-top"><h3 data-e>MIRA — Smart Reception Robot <span class="win" data-e>1st Place</span></h3><div class="when" dir="ltr" data-e>2023 – 2024</div></div>
     <p data-e>Developer &amp; Team Supervisor. Programmed core system modules and resolved hardware–software integration challenges. Supervised a <strong>12-member</strong> multidisciplinary team and managed the project budget. Awarded 1st place university-wide for graduation projects.</p>
-  </div>
-
-  <div class="proj item"><button class="x" title="حذف" type="button">✕</button>
-    <div class="proj-top"><h3 data-e>Aldiyafa Store — E-commerce Platform</h3><div class="when" data-e>2026</div></div>
-    <p data-e>Full headless commerce platform with six custom plugins (quote requests, booking capacity, kitchen scheduling, sales reporting, product reviews) and an offline-capable bilingual PWA.</p>
-    <div class="tech" data-e>Vendure · Next.js 16 · React 19 · PostgreSQL · GraphQL · Docker</div>
-  </div>
-
-
-  <div class="proj role-dev item"><button class="x" title="حذف" type="button">✕</button>
-    <div class="proj-top"><h3 data-e>AqarX — Real Estate Platform</h3><div class="when" data-e>2026</div></div>
-    <p data-e>OTP authentication with JWT, property management with image uploads, listing publication with map-based geographic search, favorites, and an admin review workflow with strict role enforcement.</p>
-    <div class="tech" data-e>NestJS · TypeORM · PostgreSQL · Redis · Docker</div>
   </div>
 
   <div class="proj role-dev item"><button class="x" title="حذف" type="button">✕</button>
@@ -553,7 +637,13 @@ h2{font-size:.88em;font-weight:700;color:var(--accent);text-transform:uppercase;
   <h2 data-e>Skills</h2>
   <dl class="sk">
     <dt class="role-dev role-net" data-e>Development</dt>
-    <dd class="role-dev role-net" data-e>JavaScript · TypeScript · Python · PHP · React · Next.js · Node.js · NestJS · Express · Tailwind CSS · REST APIs · GraphQL</dd>
+    <dd class="role-dev role-net" data-e>JavaScript · TypeScript · Python · PHP · SQL · React · Next.js · Vite · Angular · Node.js · NestJS · Express · Laravel · Tailwind CSS · Bootstrap · REST APIs · GraphQL · Socket.io</dd>
+    <dt class="role-dev" data-e>E-commerce &amp; Integrations</dt>
+    <dd class="role-dev" data-e>Vendure · WordPress · WooCommerce · Twilio (SMS / WhatsApp) · OTP Verification · Webhooks · Hostinger · cPanel</dd>
+    <dt class="role-dev" data-e>Application Security</dt>
+    <dd class="role-dev" data-e>JWT &amp; OTP Authentication · Role-Based Access Control (RBAC) · Password Hashing · SQL Injection &amp; XSS Prevention · OWASP Top 10 Basics · HTTPS / SSL</dd>
+    <dt class="role-dev" data-e>Tracking Systems</dt>
+    <dd class="role-dev" data-e>Order &amp; Shipment Tracking · GPS Fleet Tracking &amp; Map APIs · Issue &amp; Task Tracking (Jira · Trello · GitHub Issues)</dd>
     <dt class="role-dev" data-e>AI Engineering</dt>
     <dd class="role-dev" data-e>Claude API (Anthropic SDK) · Tool Use / Function Calling · Prompt Caching · Agent Orchestration &amp; Routing · Prompt Engineering · GitHub Copilot · AI-Assisted Development</dd>
     <dt class="role-dev" data-e>Databases</dt>
@@ -561,11 +651,13 @@ h2{font-size:.88em;font-weight:700;color:var(--accent);text-transform:uppercase;
     <dt class="role-it role-net" data-e>Support &amp; Operations</dt>
     <dd class="role-it role-net" data-e>Hardware &amp; Software Troubleshooting · Remote Support · POS Systems · Printers · System Installation (Windows 10/11)</dd>
     <dt class="role-it role-net" data-e>Information Security &amp; Business Continuity</dt>
-    <dd class="role-it role-net" data-e>Access Control &amp; Permissions (Active Directory) · Backup &amp; Recovery · Surveillance &amp; Access-Control Systems · Technical Documentation &amp; Reporting</dd>
+    <dd class="role-it role-net" data-e>Access Control &amp; Permissions (Active Directory · Group Policy) · Least Privilege · Password &amp; MFA Policies · Endpoint Protection &amp; Antivirus · Firewall Basics · Backup &amp; Disaster Recovery · Phishing Awareness · Kali Linux &amp; Wireshark (working knowledge)</dd>
+    <dt class="role-it role-net" data-e>Tracking Systems</dt>
+    <dd class="role-it role-net" data-e>GPS Fleet &amp; Vehicle Tracking Devices and Platforms · Asset Tracking · Helpdesk Ticketing &amp; Task Tracking (Jira · Trello)</dd>
     <dt data-e>IT &amp; Systems Administration</dt>
     <dd data-e>Windows Server · Active Directory · Microsoft 365 · Odoo ERP · Oracle ERP · Onyx Pro · Backup &amp; Recovery</dd>
     <dt class="role-it role-net" data-e>Networking &amp; Infrastructure</dt>
-    <dd class="role-it role-net" data-e>LAN / WAN · TCP/IP · Routers &amp; Switches · TP-Link · Huawei · Network Cabling · Wi-Fi Configuration</dd>
+    <dd class="role-it role-net" data-e>LAN / WAN · TCP/IP · DHCP · DNS · VLAN · VPN Basics · Routers &amp; Switches · TP-Link · Huawei · Network Cabling · Wi-Fi Configuration</dd>
     <dt class="role-it role-net" data-e>Surveillance &amp; Security</dt>
     <dd class="role-it role-net" data-e>CCTV (Hikvision · Dahua · D-Link) · iVMS-4200 · Biometric Systems</dd>
     <dt data-e>Data &amp; BI</dt>
@@ -591,6 +683,8 @@ h2{font-size:.88em;font-weight:700;color:var(--accent);text-transform:uppercase;
   <div class="cert item"><button class="x" title="حذف" type="button">✕</button><span data-e><strong>Crash Course on Python</strong></span><span class="when" data-e>2025</span></div>
   <div class="cert item"><button class="x" title="حذف" type="button">✕</button><span data-e><strong>Practical Networking Course</strong> — Technology Institute · 70 hours · Grade 96% (Excellent)</span><span class="when" data-e>2024</span></div>
   <div class="cert item"><button class="x" title="حذف" type="button">✕</button><span data-e><strong>Surveillance Systems (CCTV)</strong> — Global International Training Center · 45 hours · Grade 90% · Multi-brand IP &amp; Analog (Hikvision · Dahua · D-Link)</span><span class="when" data-e>Dec 2025 – Jan 2026</span></div>
+  <div class="cert item"><button class="x" title="حذف" type="button">✕</button><span data-e><strong>Electronic Protection &amp; Information Security Course</strong> · 12 hours</span><span class="when" data-e></span></div>
+  <div class="cert role-it role-net item"><button class="x" title="حذف" type="button">✕</button><span data-e><strong>Computer Hardware &amp; Software Maintenance</strong> · 28 hours</span><span class="when" data-e></span></div>
   </div>
 </div>
 
@@ -600,7 +694,7 @@ h2{font-size:.88em;font-weight:700;color:var(--accent);text-transform:uppercase;
 <script>
 (function(){
   "use strict";
-  var KEY = "cv-abdullah-v1";
+  var KEY = "cv-abdullah-v2";
   var $ = function(id){ return document.getElementById(id); };
   var body = document.body;
   var pAr = $("p-ar"), pEn = $("p-en");
